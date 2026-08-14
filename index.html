@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Warung Proyek — 122 Menu Website Buat yang Gabut</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Karla:ital,wght@0,400;0,500;0,700;1,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --red:#d3222a; --red-dark:#7d0e14; --yellow:#ffc42b; --cream:#fdf3dd;
+  --green:#0d6b46; --ink:#2b1b12;
+  --display:'Anton',sans-serif; --body:'Karla',sans-serif; --mono:'Space Mono',monospace;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--ink);font-family:var(--body);overflow-x:hidden;
+  background-image:radial-gradient(circle at 1px 1px, rgba(43,27,18,.05) 1px, transparent 0);background-size:20px 20px}
+::selection{background:var(--yellow);color:var(--ink)}
+
+/* ===== AWNING ===== */
+.awning{height:28px;background:repeating-linear-gradient(90deg,var(--red) 0 44px,var(--yellow) 44px 88px)}
+.scallops{height:16px;background:
+  radial-gradient(circle at 22px 0,var(--red) 15px,transparent 16px) 0 0/88px 16px repeat-x,
+  radial-gradient(circle at 66px 0,var(--yellow) 15px,transparent 16px) 0 0/88px 16px repeat-x}
+
+/* ===== LED ===== */
+.led{background:#170d05;color:var(--yellow);overflow:hidden;white-space:nowrap;font-family:var(--mono);font-weight:700;font-size:.78rem;letter-spacing:.14em;padding:.6rem 0;text-shadow:0 0 7px rgba(255,196,43,.6)}
+.led .track{display:inline-flex;width:max-content;animation:tick 40s linear infinite}
+.led .grp{display:inline-flex}
+.led .grp span{padding:0 1.4rem}
+.led .grp span::after{content:"★";padding-left:2.8rem;color:var(--red)}
+@keyframes tick{to{transform:translateX(-50%)}}
+
+/* ===== BANNER ===== */
+.banner{background:var(--red);color:#fff;padding:3rem 1.4rem 3.2rem;position:relative;overflow:hidden;border-bottom:3px solid var(--ink);
+  background-image:radial-gradient(circle at 1px 1px, rgba(255,255,255,.13) 1.5px, transparent 0);background-size:20px 20px}
+.banner-inner{max-width:1100px;margin:0 auto;position:relative}
+.banner .topline{font-family:var(--mono);font-weight:700;font-size:.72rem;text-transform:uppercase;letter-spacing:.18em;color:var(--yellow);margin-bottom:1.4rem}
+.banner h1{font-family:var(--display);font-size:clamp(3.2rem,12vw,9rem);line-height:.88;text-transform:uppercase;letter-spacing:.01em}
+.banner h1 .l1{color:var(--cream);text-shadow:5px 5px 0 var(--red-dark)}
+.banner h1 .l2{color:var(--yellow);text-shadow:5px 5px 0 var(--red-dark),10px 10px 0 rgba(0,0,0,.18)}
+.banner .sub{margin-top:1.4rem;max-width:56ch;font-size:1.05rem;line-height:1.65;color:rgba(255,255,255,.92)}
+.banner .sub mark{background:var(--yellow);color:var(--ink);padding:0 .3rem}
+.neon{display:inline-block;margin-top:1.6rem;font-family:var(--mono);font-weight:700;font-size:.8rem;text-transform:uppercase;letter-spacing:.2em;color:#fff;border:3px solid var(--yellow);border-radius:12px;padding:.55rem 1.2rem;text-shadow:0 0 8px var(--yellow);box-shadow:0 0 14px rgba(255,196,43,.45),inset 0 0 10px rgba(255,196,43,.25);animation:flicker 3.5s infinite}
+@keyframes flicker{0%,89%,91%,95%,100%{opacity:1}90%{opacity:.35}96%{opacity:.55}}
+.burst{position:absolute;right:0;top:0;width:120px;height:120px;background:var(--yellow);display:grid;place-items:center;transform:rotate(8deg);animation:wiggle 4s ease-in-out infinite}
+.burst::before{content:"";position:absolute;inset:0;background:var(--yellow);transform:rotate(45deg)}
+.burst span{position:relative;z-index:1;font-family:var(--mono);font-weight:700;font-size:.66rem;text-align:center;line-height:1.35;transform:rotate(-8deg);color:var(--ink)}
+.burst b{font-size:1.2rem;display:block}
+@keyframes wiggle{0%,100%{transform:rotate(5deg)}50%{transform:rotate(13deg)}}
+
+/* ===== CONTROL BAR ===== */
+.bar{position:sticky;top:0;z-index:40;background:var(--red);border-bottom:3px solid var(--ink);padding:.9rem 1.2rem;display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;max-width:100%}
+.bar .search{flex:1;min-width:200px;display:flex;align-items:center;gap:.5rem;background:var(--cream);border:2px solid var(--ink);padding:.5rem .8rem;box-shadow:3px 3px 0 var(--ink)}
+.bar .search input{flex:1;border:none;outline:none;background:transparent;font-family:var(--body);font-size:.95rem;color:var(--ink)}
+.bar select{font-family:var(--mono);font-weight:700;font-size:.72rem;text-transform:uppercase;border:2px solid var(--ink);background:var(--cream);color:var(--ink);padding:.5rem .6rem;box-shadow:3px 3px 0 var(--ink);cursor:pointer}
+.chip{font-family:var(--mono);font-weight:700;font-size:.72rem;text-transform:uppercase;background:transparent;color:#fff;border:2px solid var(--yellow);padding:.45rem .9rem;cursor:pointer;transition:transform .2s,background .2s}
+.chip:hover{background:rgba(255,196,43,.2);transform:translateY(-2px)}
+.chip.active{background:var(--yellow);color:var(--ink)}
+.dice{font-family:var(--mono);font-weight:700;font-size:.75rem;text-transform:uppercase;background:var(--yellow);color:var(--ink);border:2px solid var(--ink);padding:.5rem 1.1rem;cursor:pointer;box-shadow:3px 3px 0 var(--ink);transition:transform .15s,box-shadow .15s}
+.dice:hover{transform:translate(-2px,-2px);box-shadow:5px 5px 0 var(--ink)}
+.count{width:100%;font-family:var(--mono);font-size:.7rem;letter-spacing:.1em;color:var(--yellow);text-transform:uppercase}
+
+/* ===== MENU GRID ===== */
+.menu{max-width:1100px;margin:2rem auto 3.5rem;padding:0 1.2rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1.1rem}
+.mi{background:var(--cream);border:2px solid var(--ink);border-top:6px solid var(--cc,var(--red));box-shadow:5px 5px 0 var(--ink);padding:1rem 1rem 1.1rem;display:flex;flex-direction:column;gap:.55rem;transition:transform .2s,box-shadow .2s;scroll-margin-top:6rem;animation:tin .35s ease both}
+.mi:hover{transform:translate(-3px,-3px);box-shadow:8px 8px 0 var(--ink)}
+@keyframes tin{from{opacity:0;transform:translateY(14px)}}
+.mtop{display:flex;justify-content:space-between;align-items:center}
+.mcat{font-family:var(--mono);font-weight:700;font-size:.6rem;text-transform:uppercase;letter-spacing:.06em;color:var(--cc,var(--red));border:1.5px solid currentColor;padding:.12rem .5rem}
+.mlvl{font-size:.85rem;letter-spacing:.05em}
+.mi h4{font-family:var(--display);font-size:1.15rem;text-transform:uppercase;letter-spacing:.02em;line-height:1.1}
+.mi p{font-size:.88rem;line-height:1.5;flex:1;color:rgba(43,27,18,.85)}
+.mfoot{display:flex;justify-content:space-between;align-items:center;border-top:2px dashed rgba(43,27,18,.35);padding-top:.55rem}
+.mtime{font-family:var(--mono);font-weight:700;font-size:.72rem;background:var(--ink);color:var(--yellow);padding:.15rem .55rem}
+.mtag{font-family:var(--mono);font-size:.62rem;text-transform:uppercase;color:rgba(43,27,18,.6)}
+.mi.flash{animation:flash .55s ease 3}
+@keyframes flash{0%,100%{outline:0 solid var(--red)}50%{outline:6px solid var(--red);outline-offset:5px}}
+.empty{border:3px dashed var(--ink);padding:3rem 1.4rem;text-align:center;font-family:var(--display);font-size:1.4rem;text-transform:uppercase}
+
+/* ===== TIPS & FOOTER ===== */
+.tips{background:var(--green);color:var(--cream);padding:4rem 1.2rem 4.5rem;border-top:3px solid var(--ink)}
+.tips-inner{max-width:1100px;margin:0 auto}
+.tips .kicker{font-family:var(--mono);font-weight:700;font-size:.72rem;text-transform:uppercase;letter-spacing:.25em;color:var(--yellow)}
+.tips h2{font-family:var(--display);font-size:clamp(2.2rem,6vw,4rem);text-transform:uppercase;color:var(--yellow);margin:.6rem 0 2rem;text-shadow:4px 4px 0 rgba(0,0,0,.25)}
+.tip{display:grid;grid-template-columns:90px 1fr;gap:1.5rem;padding:1.6rem 0;border-top:2px dashed rgba(253,243,221,.3);align-items:start}
+.tip:last-child{border-bottom:2px dashed rgba(253,243,221,.3)}
+.tip .n{font-family:var(--display);font-size:3.2rem;line-height:1;color:transparent;-webkit-text-stroke:2px var(--yellow);transition:color .3s}
+.tip:hover .n{color:var(--yellow)}
+.tip h4{font-family:var(--display);font-size:1.3rem;text-transform:uppercase;color:var(--yellow);margin-bottom:.4rem}
+.tip p{line-height:1.65;color:rgba(253,243,221,.85);max-width:62ch}
+footer{background:var(--red);color:#fff;padding:2.4rem 1.2rem;border-top:3px solid var(--ink)}
+.foot{max-width:1100px;margin:0 auto;display:flex;flex-wrap:wrap;gap:1.2rem;justify-content:space-between;align-items:center;font-family:var(--mono);font-weight:700;font-size:.72rem;text-transform:uppercase;letter-spacing:.1em}
+.foot b{color:var(--yellow)}
+.top-btn{background:var(--yellow);color:var(--ink);border:2px solid var(--ink);font-family:var(--mono);font-weight:700;font-size:.72rem;text-transform:uppercase;padding:.5rem 1rem;cursor:pointer;box-shadow:3px 3px 0 var(--ink)}
+@media(max-width:720px){.burst{display:none}.tip{grid-template-columns:1fr;gap:.5rem}}
+</style>
+</head>
+<body>
+
+<div class="awning"></div>
+<div class="scallops"></div>
+<div class="led" aria-hidden="true"><div class="track">
+  <div class="grp"><span>122 MENU TERSEDIA</span><span>PORTOFOLIO</span><span>GAME</span><span>TOOLS</span><span>API</span><span>BISNIS</span><span>GRATIS ONGKIR</span><span>PESAN SEKARANG</span></div>
+  <div class="grp"><span>122 MENU TERSEDIA</span><span>PORTOFOLIO</span><span>GAME</span><span>TOOLS</span><span>API</span><span>BISNIS</span><span>GRATIS ONGKIR</span><span>PESAN SEKARANG</span></div>
+</div></div>
+
+<header class="banner">
+  <div class="banner-inner">
+    <div class="burst" aria-hidden="true"><span><b>122</b>MENU<br>SIAP MASAK</span></div>
+    <p class="topline">★ Buka sejak gabut melanda ★ Semua level ★ Halal & gratis 100% ★</p>
+    <h1><span class="l1">Warung</span><br><span class="l2">Proyek</span></h1>
+    <p class="sub">Edisi RAKSASA: <mark>122 ide website</mark> buat yang lagi gabut. Cari, saring sesuai level pedasmu, atau biar kami yang pesankan. Semua resep teruji — dari modal HTML doang sampai main API.</p>
+    <span class="neon">● Buka 24 Jam</span>
+  </div>
+</header>
+
+<div class="bar">
+  <div class="search">🔍<input id="q" type="text" placeholder="Cari menu… misal: kuis, cuaca, toko" autocomplete="off"></div>
+  <select id="cat"><option value="all">Semua Kategori</option></select>
+  <button class="chip active" data-l="all">Semua</button>
+  <button class="chip" data-l="1">🌶 Santai</button>
+  <button class="chip" data-l="2">🌶🌶 Seru</button>
+  <button class="chip" data-l="3">🌶🌶🌶 Nantang</button>
+  <button class="dice" id="dice">🎲 Pesankan Aja!</button>
+  <span class="count" id="count"></span>
+</div>
+
+<main class="menu"><div class="grid" id="grid"></div><div class="empty" id="empty" style="display:none">Yah, habis. Coba kata lain 🙏</div></main>
+
+<section class="tips">
+  <div class="tips-inner">
+    <p class="kicker">★ Catatan dari dapur ★</p>
+    <h2>Tips Dapur</h2>
+    <div class="tip"><span class="n">01</span><div><h4>Masak yang kecil dulu</h4><p>Pilih yang bisa kelar sekali duduk. Proyek sederhana yang <strong>kelar</strong> jauh lebih berguna daripada proyek keren yang cuma ada di kepala.</p></div></div>
+    <div class="tip"><span class="n">02</span><div><h4>Isi dulu, gaya belakangan</h4><p>Siapkan konten dulu — teks, link, data. Kalau konten siap, styling jadi cepat.</p></div></div>
+    <div class="tip"><span class="n">03</span><div><h4>Contek resep, ganti bumbu</h4><p>Ikutin tutorial boleh banget. Tapi ubah konten & tambah satu fitur buatanmu. Di situ belajarnya nempel.</p></div></div>
+    <div class="tip"><span class="n">04</span><div><h4>Langsung pajang!</h4><p>Upload ke GitHub Pages / Netlify — gratis. Proyek yang bisa dipamerin motivasinya naik 10×.</p></div></div>
+  </div>
+</section>
+
+<footer><div class="foot">
+  <span><b>Warung Proyek</b> — tidak menerima refund, hanya menerima pujian ★</span>
+  <span>Diracik pas gabut · Sabtu, 01 Agustus 2026</span>
+  <button class="top-btn" onclick="scrollTo({top:0,behavior:'smooth'})">↑ Ke Atas</button>
+</div></footer>
+
+<script>
+/* =========================================================
+   DATA: 122 menu  [nama, deskripsi, level, waktu, tag]
+   ========================================================= */
+const CATS = {
+  pribadi:{e:'👤', n:'Personal', c:'#d3222a'},
+  tools:{e:'🧰', n:'Tools', c:'#0d6b46'},
+  game:{e:'🎮', n:'Game', c:'#b3541e'},
+  fun:{e:'🎉', n:'Iseng', c:'#c2185b'},
+  belajar:{e:'📚', n:'Belajar', c:'#1a5fb4'},
+  bisnis:{e:'🏪', n:'Bisnis', c:'#7a5c00'},
+  api:{e:'🔌', n:'Data/API', c:'#00796b'},
+  sosial:{e:'🤝', n:'Sosial', c:'#a04000'},
+  kreatif:{e:'🎨', n:'Kreatif', c:'#5d4037'}
+};
+const MENU = {
+pribadi:[
+['Link-in-bio Pribadi','Satu halaman isi semua link sosmed kamu, kayak Linktree tapi buatan sendiri.',1,'± 1 JAM','HTML·CSS'],
+['Kartu Ucapan Ultah','Buat bestie: nama dia, confetti, pesan kamu. Lebih berkesan dari chat.',1,'± 1 JAM','HTML·CSS'],
+['Portofolio "Siapa Gue"','Rumah kamu di internet: bio, karya, dan kontak.',1,'± 3 JAM','HTML·CSS'],
+['CV Online Interaktif','CV yang bisa diklik & beranimasi, biar HRD ingat kamu.',2,'± 4 JAM','JS'],
+['Blog / Jurnal Pribadi','Tempat nulis cerita & pemikiran, lengkap dengan arsip.',2,'± 5 JAM','JS'],
+['Galeri Foto','Pajang foto dengan grid cantik + lightbox.',2,'± 3 JAM','JS'],
+['Undangan Digital','Undangan pernikahan online dengan countdown & ucapan.',2,'± 5 JAM','JS'],
+['Papan Resolusi','Tulis target tahun ini, centang yang tercapai.',1,'± 2 JAM','JS'],
+['Kartu Profil Game','Bio singkat gaya kartu profil pemain.',1,'± 2 JAM','HTML·CSS'],
+['Diary Ber-password','Jurnal rahasia yang dikunci, cuma kamu yang bisa buka.',2,'± 4 JAM','JS']],
+tools:[
+['Kalkulator Dasar','Tambah-kurang-kali-bagi, teman setia PR matematika.',1,'± 1 JAM','JS'],
+['Kalkulator Scientific','Sin, cos, log, akar — lengkap buat anak SMA.',2,'± 3 JAM','JS'],
+['Konversi Satuan','Panjang, berat, suhu — tinggal ketik angka.',1,'± 2 JAM','JS'],
+['Konversi Mata Uang','Kurs real-time lewat API, biar nggak rugi tukar uang.',2,'± 3 JAM','API'],
+['Generator Password','Password kuat acak, tinggal salin.',1,'± 1 JAM','JS'],
+['QR Code Generator','Ketik teks/URL, jadi QR buat dipindai.',2,'± 2 JAM','JS'],
+['Countdown Hari-H','Hitung mundur ke konser, wisuda, atau jadian.',1,'± 1 JAM','JS'],
+['Jam Dunia','Beberapa zona waktu berdampingan.',2,'± 2 JAM','JS'],
+['Stopwatch & Timer','Hitung maju-mundur dengan lap.',1,'± 2 JAM','JS'],
+['Pomodoro Timer','Fokus 25 menit, istirahat 5, biar produktif.',2,'± 3 JAM','JS'],
+['To-Do List','Catatan tugas yang nyimpen sendiri di browser.',2,'± 3 JAM','JS'],
+['Sticky Notes','Catatan tempel warna-warni di layar.',2,'± 3 JAM','JS'],
+['Pencatat Pengeluaran','Catat jajan, total otomatis, dompet aman.',2,'± 4 JAM','JS'],
+['Kalkulator Kalori','Hitung kalori makanan harian.',2,'± 3 JAM','JS'],
+['Konversi Teks','Upper, lower, reverse, capitalize — sekali klik.',1,'± 1 JAM','JS'],
+['Penghitung Kata','Hitung kata & karakter buat nugas.',1,'± 1 JAM','JS'],
+['Palet Warna Acak','Generator kombinasi warna buat desain.',1,'± 1 JAM','JS'],
+['Kontras Checker','Cek apakah kombinasi warna terbaca (aksesibilitas).',2,'± 2 JAM','JS'],
+['Base64 Encoder','Encode-decode teks buat iseng & belajar.',2,'± 2 JAM','JS'],
+['JSON Formatter','Rapikan & validasi JSON biar enak dibaca.',2,'± 2 JAM','JS'],
+['Regex Tester','Coba pola regex langsung lihat hasilnya.',3,'± 5 JAM','JS'],
+['Markdown Previewer','Ketik markdown, lihat hasilnya live.',2,'± 3 JAM','JS'],
+['Typing Speed Test','Seberapa cepat jari kamu? Skor WPM.',2,'± 3 JAM','JS'],
+['Random Picker','Undian acak buat pilih korban tugas kelompok.',1,'± 1 JAM','JS'],
+['Dadu & Koin Digital','Lempar dadu / flip koin tanpa barang.',1,'± 1 JAM','JS'],
+['Kalkulator Umur','Dari tanggal lahir ke umur presisi + hitung mundur ultah.',1,'± 2 JAM','JS'],
+['Kalender Interaktif','Kalender bulan ini dengan penanda acara.',2,'± 4 JAM','JS'],
+['Planner Zona Waktu','Cari jam meeting yang pas buat lintas negara.',3,'± 6 JAM','JS']],
+game:[
+['Tebak Angka','Komputer mikir angka, kamu nebak pakai petunjuk.',1,'± 2 JAM','JS'],
+['Batu Gunting Kertas','Lawan komputer, best of three.',1,'± 2 JAM','JS'],
+['Tic Tac Toe','X vs O, lawan teman atau komputer.',2,'± 3 JAM','JS'],
+['Memory Card','Balik kartu cari pasangan.',2,'± 3 JAM','JS'],
+['Snake','Ular makan titik, jangan nabrak diri.',2,'± 4 JAM','Canvas'],
+['2048','Geser & gabungkan angka, kejar 2048.',3,'± 6 JAM','JS'],
+['Minesweeper','Sapu ranjau, salah klik meledak.',3,'± 6 JAM','JS'],
+['Tebak Kata','Selamatkan si figur dengan nebak huruf.',2,'± 3 JAM','JS'],
+['Kuis Kepribadian','5 pertanyaan, hasil dramatis ala BuzzFeed.',2,'± 4 JAM','JS'],
+['Kuis Umum','Soal random + skor + leaderboard lokal.',2,'± 4 JAM','JS'],
+['Whack-a-Mole','Pukul tikus tanah secepat mungkin.',2,'± 3 JAM','JS'],
+['Simon Says','Ingat urutan warna & suara.',2,'± 4 JAM','JS'],
+['Flappy Clone','Burung lompat lewat pipa, siap-siap emosi.',3,'± 6 JAM','Canvas'],
+['Breakout','Pantulkan bola, hancurkan bata.',3,'± 5 JAM','Canvas'],
+['Sudoku','Grid 9x9 dengan validasi otomatis.',3,'± 7 JAM','JS'],
+['Catur Mini','Papan catur dengan aturan dasar.',3,'± 8 JAM','JS'],
+['Wordle Clone','Tebak kata 5 huruf dalam 6 percobaan.',3,'± 5 JAM','JS'],
+['Reaction Test','Secepat apa kamu klik saat layar berubah?',1,'± 1 JAM','JS'],
+['Clicker Game','Klik cookie, beli upgrade, angka naik terus.',2,'± 4 JAM','JS'],
+['Platformer','Lompat hindari rintangan, kumpulkan koin.',3,'± 8 JAM','Canvas'],
+['Typing Game','Ketik kata yang jatuh sebelum nyentuh bawah.',2,'± 4 JAM','JS'],
+['15-Puzzle','Geser kotak, urutkan angka.',3,'± 5 JAM','JS']],
+fun:[
+['Generator Gombalan','Tombol sakti penghasil gombalan saat genting.',1,'± 1 JAM','JS'],
+['Generator Nama Unik','Butuh nama buat game? Klik, dapat.',1,'± 1 JAM','JS'],
+['Random Quote','Kata mutiara biar kelihatan bijak.',1,'± 1 JAM','JS'],
+['Horoskop Harian','Ramalan bintang, buat hiburan aja.',1,'± 2 JAM','JS'],
+['Decision Wheel','Bingung milih? Putar rodanya, serahkan pada takdir.',1,'± 2 JAM','JS'],
+['Truth or Dare','Generator pertanyaan & tantangan buat nongkrong.',1,'± 2 JAM','JS'],
+['Meme Maker','Tambah teks atas-bawah di gambar, jadi meme.',2,'± 3 JAM','Canvas'],
+['Soundboard','Tombol-tombol suara lucu buat iseng.',2,'± 3 JAM','Audio'],
+['Drum Pad','Pencet tuts, keluar bunyi drum.',2,'± 3 JAM','Audio'],
+['Music Visualizer','Grafik joget ngikutin lagu (Web Audio).',3,'± 6 JAM','Audio'],
+['Lampu Disko','Layar jadi lantai disko, kedap-kedip.',2,'± 2 JAM','CSS'],
+['Confetti Button','Satu tombol, ledakan confetti. Titik.',1,'± 1 JAM','JS'],
+['Jangan Pencet','Halaman iseng: makin dipencet makin aneh.',1,'± 2 JAM','JS'],
+['Cursor Trail','Kursor ninggalin jejak bintang.',1,'± 1 JAM','JS'],
+['Matrix Rain','Hujan karakter hijau ala The Matrix.',2,'± 2 JAM','Canvas'],
+['Wallpaper Gradien','Generator gradien acak buat wallpaper.',1,'± 1 JAM','CSS']],
+belajar:[
+['Flashcard','Kartu bolak-balik buat hafalan.',2,'± 3 JAM','JS'],
+['Kamus Programming','Istilah coding dijelaskan pakai bahasa manusia.',1,'± 2 JAM','HTML·CSS'],
+['Tabel Perkalian','Klik angka, lihat hasilnya, buat adik kamu.',1,'± 2 JAM','JS'],
+['Belajar Hijaiyah','Huruf & suara buat anak belajar.',1,'± 3 JAM','JS'],
+['Latihan Soal PG','Bank soal pilihan ganda dengan skor.',2,'± 4 JAM','JS'],
+['Mind Map','Peta konsep sederhana dari satu topik.',2,'± 4 JAM','JS'],
+['Timeline Sejarah','Scroll kejadian penting secara kronologis.',2,'± 4 JAM','JS'],
+['Ensiklopedia Hewan','Kartu fakta hewan random (API).',2,'± 3 JAM','API'],
+['Belajar 10 Jari','Latihan posisi jari ngetik.',2,'± 3 JAM','JS'],
+['Simulasi Fisika','Bola memantul dengan gravitasi.',3,'± 5 JAM','Canvas'],
+['Sorting Visualizer','Tonton algoritma ngurutin dengan animasi.',3,'± 6 JAM','JS'],
+['Pathfinding Visualizer','Algoritma cari jalan (BFS/A*).',3,'± 7 JAM','JS']],
+bisnis:[
+['Landing Page Produk','Satu halaman jualan dengan CTA jelas.',1,'± 3 JAM','HTML·CSS'],
+['Katalog Menu Warung','Daftar menu + harga, kayak spanduk tapi online.',1,'± 3 JAM','HTML·CSS'],
+['Etalase Toko Online','Grid produk dengan harga & tombol pesan.',2,'± 5 JAM','JS'],
+['Form Pesan via WA','Isi form, terkirim jadi chat WhatsApp.',2,'± 3 JAM','JS'],
+['Halaman Promo','Countdown diskon biar orang FOMO.',1,'± 2 JAM','JS'],
+['Company Profile UMKM','Profil usaha: tentang, layanan, kontak.',2,'± 5 JAM','HTML·CSS'],
+['Booking Jadwal','Pilih tanggal & jam buat barbershop/salon.',3,'± 7 JAM','JS'],
+['Kasir Sederhana','Input barang, hitung total, cetak struk.',3,'± 7 JAM','JS'],
+['Invoice Generator','Isi data, jadi invoice siap print.',2,'± 4 JAM','JS'],
+['Review Wall','Papan testimoni pelanggan.',2,'± 3 JAM','JS']],
+api:[
+['Cuaca "Pakai Jaket?"','Jawab pertanyaan penting: perlu jaket atau nggak.',2,'± 4 JAM','API'],
+['Watchlist Film/Anime','Cari & simpan tontonan (Jikan/TMDB).',2,'± 6 JAM','API'],
+['Resep Masakan','Cari resep lengkap bahan & langkah.',2,'± 4 JAM','API'],
+['Tracker Gempa','Info gempa terkini dari API.',3,'± 5 JAM','API'],
+['Harga Kripto Live','Grafik & harga real-time.',3,'± 6 JAM','API'],
+['Headline Reader','Baca judul berita tanpa buka banyak tab.',3,'± 5 JAM','API'],
+['Random Avatar','Generator profil user palsu buat testing.',2,'± 2 JAM','API'],
+['Tracker ISS','Di mana stasiun luar angkasa sekarang?',3,'± 5 JAM','API'],
+['Kamus Bahasa','Arti & sinonim kata (API).',2,'± 4 JAM','API'],
+['Gambar Random','Banjirin layar dengan foto anjing lucu.',1,'± 1 JAM','API']],
+sosial:[
+['Guestbook','Papan ucapan bareng buat acara.',2,'± 3 JAM','JS'],
+['Polling','Buat voting sederhana, lihat hasil live.',2,'± 4 JAM','JS'],
+['Forum Mini','Thread diskusi ringan (localStorage).',3,'± 7 JAM','JS'],
+['Chat Sederhana','Ruang ngobrol dasar.',3,'± 7 JAM','JS'],
+['Event Countdown','Hitung mundur acara komunitas.',2,'± 3 JAM','JS'],
+['Papan Pengumuman','Info RT/kelas yang bisa di-update.',2,'± 3 JAM','JS']],
+kreatif:[
+['Canvas Paint','Menggambar bebas di layar.',2,'± 4 JAM','Canvas'],
+['Pixel Art Editor','Grid piksel buat bikin sprite.',3,'± 6 JAM','Canvas'],
+['Pola CSS','Generator pattern background.',3,'± 5 JAM','CSS'],
+['Gradient Builder','Racik gradien, salin kode CSS-nya.',1,'± 2 JAM','CSS'],
+['Box-Shadow Gen','Atur bayangan, dapat kodenya.',2,'± 3 JAM','CSS'],
+['Font Pairing','Pamer kombinasi font yang serasi.',1,'± 2 JAM','HTML·CSS'],
+['ASCII Art Gen','Ubah gambar jadi teks ASCII.',2,'± 4 JAM','Canvas'],
+['Photo Filter','Edit foto pakai filter CSS.',2,'± 3 JAM','CSS']]
+};
+
+/* ===== bangun daftar datar ===== */
+const ALL=[]; let id=0;
+for(const [c,arr] of Object.entries(MENU)) arr.forEach(m=>ALL.push({id:id++, c, n:m[0], d:m[1], l:m[2], t:m[3], g:m[4]}));
+
+/* ===== isi select kategori ===== */
+const catSel=document.getElementById('cat');
+for(const [k,v] of Object.entries(CATS)) catSel.add(new Option(v.e+' '+v.n, k));
+
+/* ===== state & render ===== */
+const grid=document.getElementById('grid'), emptyEl=document.getElementById('empty'), countEl=document.getElementById('count');
+const qIn=document.getElementById('q');
+let lvl='all', cat='all';
+const CHILI={1:'🌶',2:'🌶🌶',3:'🌶🌶'};
+
+function render(){
+  const q=qIn.value.trim().toLowerCase();
+  const items=ALL.filter(it =>
+    (lvl==='all'||it.l==lvl) && (cat==='all'||it.c===cat) &&
+    (!q || it.n.toLowerCase().includes(q) || it.d.toLowerCase().includes(q)));
+  countEl.textContent='Menampilkan '+items.length+' / '+ALL.length+' menu';
+  emptyEl.style.display=items.length?'none':'block';
+  grid.innerHTML=items.map(it=>{
+    const c=CATS[it.c];
+    return `<article class="mi" data-id="${it.id}" style="--cc:${c.c}">
+      <div class="mtop"><span class="mcat">${c.e} ${c.n}</span><span class="mlvl" title="Level ${it.l}">${CHILI[it.l]}</span></div>
+      <h4>${it.n}</h4><p>${it.d}</p>
+      <div class="mfoot"><span class="mtime">${it.t}</span><span class="mtag">${it.g}</span></div>
+    </article>`;
+  }).join('');
+}
+qIn.addEventListener('input',render);
+catSel.addEventListener('change',()=>{cat=catSel.value;render();});
+document.querySelectorAll('.chip[data-l]').forEach(ch=>ch.addEventListener('click',()=>{
+  document.querySelectorAll('.chip[data-l]').forEach(x=>x.classList.remove('active'));
+  ch.classList.add('active'); lvl=ch.dataset.l; render();
+}));
+
+/* ===== tombol acak ===== */
+document.getElementById('dice').addEventListener('click',()=>{
+  const q=qIn.value.trim().toLowerCase();
+  const pool=ALL.filter(it=>(lvl==='all'||it.l==lvl)&&(cat==='all'||it.c===cat)&&(!q||it.n.toLowerCase().includes(q)));
+  if(!pool.length)return;
+  const pick=pool[Math.floor(Math.random()*pool.length)];
+  render();
+  const el=grid.querySelector(`[data-id="${pick.id}"]`);
+  if(el){ el.scrollIntoView({behavior:'smooth',block:'center'}); el.classList.add('flash'); setTimeout(()=>el.classList.remove('flash'),1800); }
+});
+
+render();
+</script>
+</body>
+</html>
